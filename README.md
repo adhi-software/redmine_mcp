@@ -2,6 +2,12 @@
 
 A Redmine plugin that provides access to Redmine data through the MCP tool.
 
+Additional plugins can add their own MCP tools through the `:redmine_mcp_register_tools` hook. 
+Tools are currently available from these plugins:
+- ERPmine
+- ERPmine Resident
+- Redmine OpenTelemetry
+
 
 ## Installation
 
@@ -11,15 +17,15 @@ A Redmine plugin that provides access to Redmine data through the MCP tool.
 
 | Redmine Version | Plugin Version |
 |-----------------|----------------|
-| 7.0.x            | 1.0, 1.0.1    |
+| 7.0.x            | 1.0, 1.0.1, 1.0.2    |
 
 ---
 
-## Release Notes for v1.0.1
+## Release Notes for v1.0.2
 
 - **Features**
   ```text
-   - Added hook for MCP plugin tool.
+   - Added plugin information.
   ```
 ---
 

@@ -14,6 +14,7 @@ Redmine::Plugin.register :redmine_mcp do
   description 'Redmine MCP'
   version RedmineMcp::VERSION
   requires_redmine version_or_higher: '6.0.0'
+  url 'https://www.redmine.org/plugins/redmine_mcp'
   author_url 'http://www.adhisoftware.co.in/'
 
   # No permission of its own: the endpoint authenticates with a REST API key and
